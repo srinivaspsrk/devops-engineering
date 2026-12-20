@@ -6,5 +6,6 @@ def sample_function():
     print("1 last time")
     print("Goodbye!")
     print("Repeat")
+    print("Over")
 
 sample_function()
