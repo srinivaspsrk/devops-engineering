@@ -1,2 +1,2 @@
 print("Sample2")
-print("Repeat")
+print("This is another sample Python script.")
